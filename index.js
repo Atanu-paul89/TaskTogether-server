@@ -1,3 +1,4 @@
+
 const express = require('express');
 const cors = require('cors');
 const mongoose = require('mongoose');
@@ -21,7 +22,6 @@ mongoose.connect(uri)
 const assignmentRoutes = require('./routes/assignments');
 const submittedAssignmentRoutes = require('./routes/submittedAssignments');
 const authRoutes = require('./routes/auth'); 
-
 
 app.use('/assignments', assignmentRoutes);
 app.use('/submitted-assignments', submittedAssignmentRoutes);

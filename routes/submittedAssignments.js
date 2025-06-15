@@ -107,7 +107,7 @@ router.put('/:id/grade', async (req, res) => {
 
         submission.obtainedMarks = obtainedMarks;
         submission.feedback = feedback;
-        submission.status = status; '
+        submission.status = status; 
         submission.gradedBy = gradedBy;
         submission.gradedAt = gradedAt;
 
