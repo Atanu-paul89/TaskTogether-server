@@ -4,11 +4,11 @@ const assignmentSchema = new mongoose.Schema({
     title: { type: String, required: true },
     description: { type: String, required: true },
     marks: { type: Number, required: true },
-    thumbnail: { type: String, required: true }, // URL for the thumbnail image
+    thumbnail: { type: String, required: true }, 
     difficulty: { type: String, required: true, enum: ['easy', 'medium', 'hard'] },
     dueDate: { type: Date, required: true },
-    creatorEmail: { type: String, required: true }, // Email of the user who created the assignment
-    creatorName: { type: String, required: true }, // Name of the user who created the assignment
+    creatorEmail: { type: String, required: true }, 
+    creatorName: { type: String, required: true }, 
     createdAt: { type: Date, default: Date.now }
 });
 
