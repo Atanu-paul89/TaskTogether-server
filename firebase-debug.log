@@ -1,0 +1,16 @@
+[debug] [2025-06-15T13:18:43.424Z] ----------------------------------------------------------------------
+[debug] [2025-06-15T13:18:43.426Z] Command:       D:\node.exe C:\Users\Lenovo\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2025-06-15T13:18:43.427Z] CLI Version:   14.7.0
+[debug] [2025-06-15T13:18:43.427Z] Platform:      win32
+[debug] [2025-06-15T13:18:43.427Z] Node Version:  v23.5.0
+[debug] [2025-06-15T13:18:43.427Z] Time:          Sun Jun 15 2025 19:18:43 GMT+0600 (Bangladesh Standard Time)
+[debug] [2025-06-15T13:18:43.427Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-06-15T13:18:43.605Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-06-15T13:18:43.606Z] > authorizing via signed-in user (bijoyapaul1111@gmail.com)
+[debug] [2025-06-15T13:18:43.606Z] [iam] checking project a11-tasktogether for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-06-15T13:18:43.607Z] Checked if tokens are valid: true, expires at: 1749995208506
+[debug] [2025-06-15T13:18:43.607Z] Checked if tokens are valid: true, expires at: 1749995208506
+[debug] [2025-06-15T13:18:43.608Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/a11-tasktogether:testIamPermissions [none]
+[debug] [2025-06-15T13:18:43.608Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/a11-tasktogether:testIamPermissions x-goog-quota-user=projects/a11-tasktogether
+[debug] [2025-06-15T13:18:43.608Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/a11-tasktogether:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
